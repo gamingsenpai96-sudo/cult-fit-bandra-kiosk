@@ -2,6 +2,8 @@
 
 An interactive widescreen (`1920 × 1080`) digital touchscreen kiosk prototype built for **Cult.fit Bandra** (`Gitanjali Arcade · 3rd & 2nd Floor`). It demonstrates how gym members can browse workout categories, locate equipment on an accurate interactive SVG floor plan, inspect individual machine availability, and view live simulated machine usage stopwatches including automatic 20-minute occupancy notices.
 
+- **Live Prototype (GitHub Pages):** https://gamingsenpai96-sudo.github.io/cult-fit-bandra-kiosk/
+
 ---
 
 ## Screenshots
