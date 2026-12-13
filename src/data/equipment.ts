@@ -218,7 +218,7 @@ export const EQUIPMENT_LIST: EquipmentItem[] = [
     id: 'leg-extension',
     name: 'Leg Extension + Leg Curl',
     floorLocation: '3rd Floor · Central Lower-Body Zone',
-    categories: ['lower-body'],
+    categories: ['lower-body', 'full-body'],
     goalTags: ['legs-glutes'],
     initialElapsedSeconds: 12 * 60 + 44, // 00:12:44
     initiallyRunning: true,
